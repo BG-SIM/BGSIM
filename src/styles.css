@@ -1784,13 +1784,13 @@ body.is-dragging { cursor: grabbing; }
   border-radius: 999px;
   background:
     linear-gradient(90deg, #fff6d2 0%, #ffc35c 2%, #ec7a20 5%, rgba(222, 110, 30, 0) 15%),
-    repeating-linear-gradient(112deg, rgba(255, 238, 200, 0.16) 0 3px, rgba(0, 0, 0, 0.22) 3px 7px),
-    linear-gradient(90deg, #8f5023 0%, #73401b 24%, #4f2c16 58%, #35200f 100%);
+    url('/img/bg/rope.png') left center / auto 100% repeat-x,
+    linear-gradient(180deg, #5e3a1a, #2e1a0b);
   box-shadow:
-    inset 0 1px 0 rgba(255, 224, 170, 0.28),
+    inset 0 1px 0 rgba(255, 224, 170, 0.22),
     inset 0 -2px 3px rgba(0, 0, 0, 0.5),
-    0 0 16px rgba(255, 138, 30, 0.45),
-    0 0 34px rgba(255, 90, 10, 0.2);
+    0 0 16px rgba(255, 138, 30, 0.4),
+    0 0 34px rgba(255, 90, 10, 0.18);
   transition: width 0.22s linear;
 }
 .burn-rope-tail::before {
@@ -1802,7 +1802,7 @@ body.is-dragging { cursor: grabbing; }
   height: 18px;
   margin-top: -9px;
   border-radius: 50%;
-  background: radial-gradient(circle, #fff6cf 0%, #ffbb4d 36%, #ff6a00 62%, rgba(255, 80, 0, 0) 78%);
+  background: url('/img/bg/rope-ember.png') center / contain no-repeat;
   box-shadow: 0 0 20px 8px rgba(255, 120, 20, 0.55), 0 0 6px 2px rgba(255, 230, 150, 0.7);
   animation: ropeEmber 0.42s ease-in-out infinite alternate;
 }
@@ -2974,16 +2974,17 @@ body.is-dragging .hand-card:hover .hand-card-inner,
 }
 .gold-pips { display: inline-flex; align-items: center; gap: 3px; }
 .gold-pip {
-  width: 16px;
-  height: 16px;
-  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  border-radius: 0;
   display: inline-block;
-  background:
-    radial-gradient(circle at 42% 34%, #fff3c4, #e7bb55 38%, #8a5c14 78%, #4a2f06 100%);
-  box-shadow: 0 0 0 1px #3a2508, 0 1px 2px rgba(0, 0, 0, 0.7);
-  filter: brightness(0.45) saturate(0.6);
+  background: url('/img/bg/coin.png') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: brightness(0.4) saturate(0.3) contrast(0.9);
 }
-.gold-pip.on { filter: none; box-shadow: 0 0 0 1px #3a2508, 0 0 5px rgba(255, 205, 90, 0.65); }
+.gold-pip.on {
+  filter: brightness(1.18) saturate(1.15) drop-shadow(0 0 4px rgba(255, 205, 90, 0.85));
+}
 
 /* 鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺?HERO AREA 鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺?   The real bottom-centre: hero portrait, armour shield and health drop pinned
    to its right edge, a big round hero power to the right, and two padlocked
@@ -3009,22 +3010,23 @@ body.is-dragging .hand-card:hover .hand-card-inner,
   text-shadow: 0 2px 2px rgba(0, 0, 0, 0.95), 0 0 6px rgba(0, 0, 0, 0.6);
 }
 .hs-armor {
-  width: 42px;
-  height: 47px;
+  width: 44px;
+  height: 50px;
   font-size: 23px;
-  background: linear-gradient(180deg, #fdfaf1, #dfd8c6 46%, #a9a291 78%, #8b8473);
-  border: 2px solid #332b1d;
-  border-radius: 46% 46% 42% 42% / 38% 38% 62% 62%;
-  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.9), inset 0 -2px 4px rgba(0, 0, 0, 0.35), 0 2px 5px rgba(0, 0, 0, 0.6);
+  background: url('/img/bg/armor.png') center / 100% 100% no-repeat;
+  border: 0;
+  border-radius: 0;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.7));
 }
 .hs-health {
-  width: 52px;
-  height: 58px;
-  font-size: 29px;
-  background: radial-gradient(circle at 40% 26%, #ff9278, #cf2c1c 55%, #740d06 100%);
-  border: 2px solid #380b05;
-  border-radius: 48% 48% 50% 50% / 40% 40% 64% 64%;
-  box-shadow: inset 0 2px 0 rgba(255, 190, 170, 0.55), inset 0 -4px 8px rgba(0, 0, 0, 0.4), 0 3px 6px rgba(0, 0, 0, 0.65);
+  width: 50px;
+  height: 66px;
+  font-size: 24px;
+  padding-top: 9px;
+  background: url('/img/bg/health.png') center / 100% 100% no-repeat;
+  border: 0;
+  border-radius: 0;
+  filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.7));
 }
 
 /* hero power: a big round socket with the cost on a gold gem */
@@ -3068,14 +3070,16 @@ body.is-dragging .hand-card:hover .hand-card-inner,
   display: grid;
   place-items: center;
   color: #e8c877;
-  background: radial-gradient(circle at 40% 30%, #6a4c26, #2c1d10 72%);
-  border: 3px solid #8a6a2e;
-  box-shadow: 0 5px 11px rgba(0, 0, 0, 0.68), inset 0 0 16px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 226, 170, 0.25);
+  background:
+    url('/img/bg/trinket-ring.png') center / 100% 100% no-repeat,
+    radial-gradient(circle at 50% 42%, #3a2614, #140c06 82%);
+  border: 2px solid #8a6a2e;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.55), 0 5px 11px rgba(0, 0, 0, 0.7), inset 0 0 16px rgba(0, 0, 0, 0.6);
 }
 .trinket-empty .trinket-star {
-  font-size: 32px;
+  font-size: 28px;
   line-height: 1;
-  opacity: 0.9;
+  opacity: 0.8;
   text-shadow: 0 2px 4px #000, 0 0 10px rgba(255, 210, 120, 0.35);
 }
 .trinket-empty .trinket-lock {
@@ -3093,6 +3097,21 @@ body.is-dragging .hand-card:hover .hand-card-inner,
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.7);
 }
 .trinket-lock svg { width: 14px; height: 16px; fill: #3c2a0e; }
+
+/* The dark-gift button wears the real medallion instead of a glyph. */
+.gift-btn {
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+.gift-btn .round-icon {
+  width: 100%;
+  height: 100%;
+  font-size: 0;
+  color: transparent;
+  background: url('/img/bg/dark-gift.png') center / contain no-repeat;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.85));
+}
 
 /* 鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺?HERO SELECT 鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺?   The real table picks heroes on the board itself: a violet banner, four
    arched portraits with a name plinth, armour shield and a confirm pill. */
@@ -3887,15 +3906,15 @@ body.is-dragging .hand-card:hover .hand-card-inner,
 .opp-bar {
   display: block;
   height: 6px;
-  border-radius: 3px;
-  background: rgba(0, 0, 0, 0.62);
+  border-radius: 0;
+  background: url('/img/bg/hp-track.png') center / 100% 100% no-repeat;
   overflow: hidden;
   box-shadow: 0 1px 1px rgba(0, 0, 0, 0.55);
 }
-.opp-bar i { display: block; height: 100%; border-radius: 3px; transition: width 0.25s ease; }
-.opp-bar.armor { height: 4px; }
-.opp-bar.health i { background: linear-gradient(180deg, #ff6a4a, #c8241a); }
-.opp-bar.armor i { background: linear-gradient(180deg, #eef1f4, #a9b0b8); }
+.opp-bar i { display: block; height: 100%; border-radius: 0; transition: width 0.25s ease; }
+.opp-bar.armor { height: 5px; }
+.opp-bar.health i { background: url('/img/bg/hp-fill.png') center / 100% 100% no-repeat; }
+.opp-bar.armor i { background: url('/img/bg/armor-fill.png') center / 100% 100% no-repeat; }
 
 /* A chosen trinket keeps the gold socket rim; the padlock only belongs on the
    empty, still-locked ones. */
